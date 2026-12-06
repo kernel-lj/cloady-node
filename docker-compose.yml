@@ -1,0 +1,12 @@
+services:
+  xray:
+    build: .
+    environment:
+      - PORT=8080
+    ports:
+      - "8080:8080"
+    deploy:
+      resources:
+        limits:
+          cpus: "0.25"
+          memory: "256M"
